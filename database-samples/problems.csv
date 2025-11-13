@@ -1,0 +1,5 @@
+id,server_id,date,description,solution,notes,resolved_date,status,created_at
+550e8400-e29b-41d4-a716-446655440301,550e8400-e29b-41d4-a716-446655440001,2024-12-04,Daily backup failed for Web Server 01,Increased disk space and cleared old backup files,Disk space was at 98% capacity,2024-12-04,resolved,2024-12-04T08:00:00Z
+550e8400-e29b-41d4-a716-446655440302,550e8400-e29b-41d4-a716-446655440003,2024-12-02,Network timeout during backup for File Server,Configured backup to retry on network failure,Network was unstable during backup window,2024-12-03,resolved,2024-12-02T09:30:00Z
+550e8400-e29b-41d4-a716-446655440303,550e8400-e29b-41d4-a716-446655440002,2024-12-18,Database backup taking longer than usual,Optimized backup queries and scheduled during low usage,Database size has grown significantly,,open,2024-12-18T07:15:00Z
+550e8400-e29b-41d4-a716-446655440304,550e8400-e29b-41d4-a716-446655440004,2024-12-17,Mail server backup incomplete,Investigating mail database corruption issues,Some mailbox files appear corrupted,,open,2024-12-17T06:45:00Z

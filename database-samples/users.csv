@@ -1,0 +1,6 @@
+id,username,password,email,full_name,role,is_active,last_login,created_at,created_by
+550e8400-e29b-41d4-a716-446655440101,admin,admin,admin@company.com,System Administrator,admin,true,2024-12-19T10:30:00Z,2024-01-01T00:00:00Z,system
+550e8400-e29b-41d4-a716-446655440102,editor1,demo123,editor@company.com,Backup Editor,editor,true,2024-12-18T14:20:00Z,2024-01-01T00:00:00Z,550e8400-e29b-41d4-a716-446655440101
+550e8400-e29b-41d4-a716-446655440103,viewer1,demo123,viewer@company.com,Report Viewer,viewer,true,2024-12-17T09:15:00Z,2024-01-01T00:00:00Z,550e8400-e29b-41d4-a716-446655440101
+550e8400-e29b-41d4-a716-446655440104,john.doe,password123,john.doe@company.com,John Doe,editor,true,2024-12-16T16:45:00Z,2024-02-01T00:00:00Z,550e8400-e29b-41d4-a716-446655440101
+550e8400-e29b-41d4-a716-446655440105,jane.smith,password123,jane.smith@company.com,Jane Smith,viewer,true,2024-12-15T11:30:00Z,2024-02-01T00:00:00Z,550e8400-e29b-41d4-a716-446655440101

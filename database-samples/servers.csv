@@ -1,0 +1,8 @@
+id,name,description,environment,url,daily_backup_enabled,monthly_backup_enabled,created_at
+550e8400-e29b-41d4-a716-446655440001,Web Server 01,Primary web server,Production,web01.company.com,true,true,2024-01-15T08:00:00Z
+550e8400-e29b-41d4-a716-446655440002,Database Server,MySQL database server,Production,db01.company.com,true,true,2024-01-15T08:00:00Z
+550e8400-e29b-41d4-a716-446655440003,File Server,Document storage server,Production,file01.company.com,true,true,2024-01-15T08:00:00Z
+550e8400-e29b-41d4-a716-446655440004,Mail Server,Email server,Production,mail01.company.com,true,true,2024-01-15T08:00:00Z
+550e8400-e29b-41d4-a716-446655440005,Application Server,Application server,Production,app01.company.com,true,true,2024-01-15T08:00:00Z
+550e8400-e29b-41d4-a716-446655440006,Test Server,Testing environment server,Staging,test01.company.com,true,false,2024-01-15T08:00:00Z
+550e8400-e29b-41d4-a716-446655440007,Dev Server,Development server,Development,dev01.company.com,false,false,2024-01-15T08:00:00Z
